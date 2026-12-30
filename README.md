@@ -8,7 +8,7 @@ I build web and Android apps. I care about the little details that make a conver
 
 [**Heshlynk**](https://github.com/hemantjoshidev06/Heshlynk) is a messenger for friends and study groups. A message can become a shared deadline on the Class Board. When the group gets a new post, the Android app can wake up without putting the text in a Firebase notification.
 
-[Try the web app](https://heshlynk.heshlynk.workers.dev/) · [Get the Android beta](https://github.com/hemantjoshidev06/Heshlynk/releases/tag/v3.1.0-beta.1) · [See how I test delivery](https://github.com/hemantjoshidev06/Heshlynk/blob/main/BETA.md)
+[Try the web app](https://heshlynk.heshlynk.workers.dev/) · [Get the Android beta](https://github.com/hemantjoshidev06/Heshlynk/releases/tag/v3.2.0-beta.1) · [See how I test delivery](https://github.com/hemantjoshidev06/Heshlynk/blob/main/BETA.md)
 
 ### A test worth reading
 
